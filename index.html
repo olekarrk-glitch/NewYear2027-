@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #ff758c, #8e44ad, #302b63);
+    overflow: hidden;
+}
+
+.container {
+    padding: 30px;
+    width: 90%;
+    max-width: 450px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 0 30px rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.name {
+    color: #ffe66d;
+    font-size: 28px;
+    margin: 15px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+button {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #e91e63;
+    transform: scale(1.05);
+}
+
+#surprise {
+    display: none;
+    color: #fff3a3;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.heart {
+    position: absolute;
+    animation: fall 6s linear infinite;
+    top: -30px;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎉 Happy New Year 2027 🎉</h1>
+
+    <div class="name">
+        Dear Best Friend ❤️
+    </div>
+
+    <p>
+        May this New Year bring you endless happiness,
+        beautiful memories, success and lots of smiles.
+    </p>
+
+    <p>
+        Thank you for being a wonderful friend.
+        I hope all your dreams come true! 🌸
+    </p>
+
+    <h2>✨ Welcome 2027 ✨</h2>
+
+    <button onclick="showSurprise()">
+        Click for a Surprise 💝
+    </button>
+
+    <div id="surprise">
+        You are a special friend! 🥰<br>
+        Keep smiling and shining always!<br>
+        Wishing you 365 days of happiness! ❤️
+    </div>
+
+</div>
+
+<script>
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+
+function createHeart() {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = "20px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 400);
+</script>
+
+</body>
+</html>
